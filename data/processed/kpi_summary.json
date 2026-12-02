@@ -1,0 +1,564 @@
+{
+  "validation": {
+    "raw_rows": 27800,
+    "unparseable_dates": 0,
+    "days_not_50_rows": {
+      "2025-03-01": 100
+    },
+    "duplicate_slots_removed": 50,
+    "days_after_cleaning": 555,
+    "all_days_have_50": true,
+    "missing_calendar_days": [
+      "2025-03-14",
+      "2025-03-25",
+      "2025-07-11",
+      "2025-08-13"
+    ],
+    "date_min": "2024-05-18",
+    "date_max": "2025-11-27",
+    "position_out_of_range": 0,
+    "null_cells": 0,
+    "popularity_zero_rows": 136,
+    "very_short_tracks_lt_60s": 12,
+    "very_long_tracks_gt_8min": 58,
+    "clean_rows": 27750,
+    "artist_strings_before": 342,
+    "artist_strings_after": 341,
+    "unique_songs": 803,
+    "unique_artists_after_split": 355,
+    "artist_credits": 34403
+  },
+  "kpis": {
+    "Artist Concentration Index": 116.43193736499497,
+    "Unique Artist Count": 355,
+    "Collaboration Ratio": 0.1770810810810811,
+    "Explicit Content Share": 0.32036036036036036,
+    "Single vs Album Ratio": 0.6627809157553178,
+    "Content Variety Index": 0.7847038146036465,
+    "Top-5 Concentration (CR5)": 0.15315524808882947,
+    "Avg Daily Unique Artists": 48.48108108108108,
+    "Diversity Score (daily avg)": 0.7803200952860418,
+    "Avg Daily ACI": 386.74134904679187
+  },
+  "concentration": {
+    "aci": 116.43193736499497,
+    "cr5": 0.15315524808882947,
+    "cr10": 0.228148707961515,
+    "unique_artists": 355,
+    "diversity_score": 0.010318867540621458,
+    "entropy": 0.85108596750245,
+    "total_credits": 34403,
+    "gini": 0.675949403364348,
+    "daily_aci_median": 276.80730986294014,
+    "days_aci_over_1000": 22,
+    "max_daily_aci": 3285.8668565325734,
+    "max_daily_aci_date": "2025-04-21"
+  },
+  "collaboration": {
+    "collab_ratio": 0.1770810810810811,
+    "avg_artists_per_track": 1.2397477477477477,
+    "avg_artists_in_collabs": 2.353886853886854,
+    "collab_ratio_ext": 0.23318918918918918,
+    "song_level_collab_ratio": 0.1610978520286396,
+    "by_rank_group": [
+      {
+        "rank_group": "Top 10",
+        "slots": 5550,
+        "collab_ratio": 0.1838,
+        "avg_artists": 1.2306
+      },
+      {
+        "rank_group": "11-25",
+        "slots": 8325,
+        "collab_ratio": 0.1994,
+        "avg_artists": 1.281
+      },
+      {
+        "rank_group": "26-50",
+        "slots": 13875,
+        "collab_ratio": 0.161,
+        "avg_artists": 1.2187
+      },
+      {
+        "rank_group": "Top 50 (all)",
+        "slots": 27750,
+        "collab_ratio": 0.1771,
+        "avg_artists": 1.2397
+      }
+    ],
+    "profile": [
+      {
+        "collab_type": "Collaboration",
+        "slots": 4914,
+        "avg_position": 24.332,
+        "avg_popularity": 84.932,
+        "top10_share": 0.208
+      },
+      {
+        "collab_type": "Solo",
+        "slots": 22836,
+        "avg_position": 25.751,
+        "avg_popularity": 87.704,
+        "top10_share": 0.198
+      }
+    ]
+  },
+  "network": {
+    "nodes": 154,
+    "edges": 139,
+    "density": 0.011798658857482387,
+    "components": 41,
+    "largest_component": 19,
+    "largest_component_members": [
+      "ArrDee",
+      "Becky Hill",
+      "Bou",
+      "Chase & Status",
+      "Clavish",
+      "Clementine Douglas",
+      "D-Block Europe",
+      "D.O.D",
+      "Flowdan",
+      "Fredo",
+      "Hedex",
+      "Jazzy",
+      "MK",
+      "RAYE",
+      "Slay",
+      "Sonny Fodera",
+      "Stormzy",
+      "The Blessed Madonna",
+      "cass\u00f6"
+    ],
+    "top_degree": {
+      "The Weeknd": 7,
+      "Central Cee": 6,
+      "Chase & Status": 6,
+      "Sonny Fodera": 5,
+      "David Guetta": 5,
+      "Ella Henderson": 5,
+      "Jung Kook": 5,
+      "Fred again..": 4
+    },
+    "top_betweenness": {
+      "Chase & Status": 0.01,
+      "Central Cee": 0.01,
+      "Becky Hill": 0.006,
+      "Sonny Fodera": 0.006,
+      "Stormzy": 0.006
+    }
+  },
+  "uk_involvement": {
+    "uk_share_all": 0.18846846846846846,
+    "intl_share_all": 0.5738018018018018,
+    "uk_share_collab": 0.4835164835164835,
+    "uk_share_solo": 0.12497810474689088,
+    "uk_share_top10": 0.17621621621621622,
+    "uk_share_26_50": 0.177009009009009
+  },
+  "explicit": {
+    "explicit_share": 0.32036036036036036,
+    "song_level_explicit_share": 0.40930787589498807,
+    "by_rank_group": [
+      {
+        "rank_group": "Top 10",
+        "slots": 5550,
+        "explicit_share": 0.4038
+      },
+      {
+        "rank_group": "11-25",
+        "slots": 8325,
+        "explicit_share": 0.3318
+      },
+      {
+        "rank_group": "26-50",
+        "slots": 13875,
+        "explicit_share": 0.2801
+      }
+    ],
+    "profile": [
+      {
+        "explicit_label": "Clean",
+        "slots": 18860,
+        "avg_position": 26.463,
+        "avg_popularity": 87.084,
+        "top10_share": 0.175,
+        "avg_duration_min": 3.269,
+        "collab_ratio": 0.144
+      },
+      {
+        "explicit_label": "Explicit",
+        "slots": 8890,
+        "avg_position": 23.456,
+        "avg_popularity": 87.488,
+        "top10_share": 0.252,
+        "avg_duration_min": 3.331,
+        "collab_ratio": 0.247
+      }
+    ]
+  },
+  "album": {
+    "single_share": 0.39747747747747747,
+    "album_share": 0.5997117117117117,
+    "compilation_share": 0.002810810810810811,
+    "single_album_ratio": 0.6627809157553178,
+    "type_profile": [
+      {
+        "album_type": "Album",
+        "slots": 16642,
+        "unique_songs": 621,
+        "avg_position": 27.721,
+        "avg_popularity": 86.867,
+        "top10_share": 0.153,
+        "avg_total_tracks": 15.678,
+        "slot_share_pct": 60.0
+      },
+      {
+        "album_type": "Single",
+        "slots": 11030,
+        "unique_songs": 238,
+        "avg_position": 22.175,
+        "avg_popularity": 87.8,
+        "top10_share": 0.272,
+        "avg_total_tracks": 1.271,
+        "slot_share_pct": 39.7
+      },
+      {
+        "album_type": "Compilation",
+        "slots": 78,
+        "unique_songs": 7,
+        "avg_position": 21.833,
+        "avg_popularity": 77.833,
+        "top10_share": 0.038,
+        "avg_total_tracks": 58.436,
+        "slot_share_pct": 0.3
+      }
+    ],
+    "size_profile": [
+      {
+        "album_size_bucket": "1 track",
+        "slots": 9328,
+        "unique_songs": 186,
+        "avg_position": 21.513,
+        "top10_share": 0.288,
+        "slot_share_pct": 33.6
+      },
+      {
+        "album_size_bucket": "2-6",
+        "slots": 1663,
+        "unique_songs": 52,
+        "avg_position": 25.45,
+        "top10_share": 0.188,
+        "slot_share_pct": 6.0
+      },
+      {
+        "album_size_bucket": "7-12",
+        "slots": 5105,
+        "unique_songs": 175,
+        "avg_position": 26.351,
+        "top10_share": 0.187,
+        "slot_share_pct": 18.4
+      },
+      {
+        "album_size_bucket": "13-20",
+        "slots": 9604,
+        "unique_songs": 301,
+        "avg_position": 27.962,
+        "top10_share": 0.147,
+        "slot_share_pct": 34.6
+      },
+      {
+        "album_size_bucket": "21+",
+        "slots": 2050,
+        "unique_songs": 167,
+        "avg_position": 30.03,
+        "top10_share": 0.092,
+        "slot_share_pct": 7.4
+      }
+    ]
+  },
+  "duration": {
+    "mean_min": 3.289193227027027,
+    "median_min": 3.1082666666666667,
+    "short_share": 0.39654054054054055,
+    "medium_share": 0.43967567567567567,
+    "long_share": 0.16378378378378378,
+    "by_rank_group": [
+      {
+        "rank_group": "Top 10",
+        "mean": 3.225,
+        "median": 3.056
+      },
+      {
+        "rank_group": "11-25",
+        "mean": 3.243,
+        "median": 3.081
+      },
+      {
+        "rank_group": "26-50",
+        "mean": 3.342,
+        "median": 3.3
+      }
+    ],
+    "vs_popularity": [
+      {
+        "popularity_bucket": "Below 80",
+        "slots": 3662,
+        "avg_duration_min": 3.326,
+        "median_duration_min": 3.193,
+        "short_share": 0.43,
+        "long_share": 0.176
+      },
+      {
+        "popularity_bucket": "80-89",
+        "slots": 11670,
+        "avg_duration_min": 3.339,
+        "median_duration_min": 3.389,
+        "short_share": 0.376,
+        "long_share": 0.196
+      },
+      {
+        "popularity_bucket": "90+",
+        "slots": 12282,
+        "avg_duration_min": 3.225,
+        "median_duration_min": 3.08,
+        "short_share": 0.409,
+        "long_share": 0.127
+      }
+    ]
+  },
+  "cvi_parts": {
+    "Release type": 0.6279442821767924,
+    "Explicit flag": 0.9047729058246874,
+    "Duration bucket": 0.9324483469162125,
+    "Solo / collab": 0.6736497234968934
+  },
+  "top_artists": [
+    {
+      "rank": 1,
+      "artist": "Taylor Swift",
+      "appearances": 2091,
+      "slot_share_pct": 7.54,
+      "unique_songs": 86,
+      "days_on_chart": 499,
+      "avg_position": 26.8,
+      "best_position": 1,
+      "collab_share_pct": 0.0
+    },
+    {
+      "rank": 2,
+      "artist": "Sabrina Carpenter",
+      "appearances": 964,
+      "slot_share_pct": 3.47,
+      "unique_songs": 14,
+      "days_on_chart": 311,
+      "avg_position": 17.1,
+      "best_position": 1,
+      "collab_share_pct": 0.0
+    },
+    {
+      "rank": 3,
+      "artist": "Billie Eilish",
+      "appearances": 887,
+      "slot_share_pct": 3.2,
+      "unique_songs": 13,
+      "days_on_chart": 409,
+      "avg_position": 19.3,
+      "best_position": 1,
+      "collab_share_pct": 7.8
+    },
+    {
+      "rank": 4,
+      "artist": "Olivia Rodrigo",
+      "appearances": 693,
+      "slot_share_pct": 2.5,
+      "unique_songs": 18,
+      "days_on_chart": 290,
+      "avg_position": 21.0,
+      "best_position": 2,
+      "collab_share_pct": 7.4
+    },
+    {
+      "rank": 5,
+      "artist": "Chappell Roan",
+      "appearances": 634,
+      "slot_share_pct": 2.28,
+      "unique_songs": 5,
+      "days_on_chart": 224,
+      "avg_position": 22.4,
+      "best_position": 2,
+      "collab_share_pct": 0.0
+    },
+    {
+      "rank": 6,
+      "artist": "Benson Boone",
+      "appearances": 537,
+      "slot_share_pct": 1.94,
+      "unique_songs": 2,
+      "days_on_chart": 307,
+      "avg_position": 16.8,
+      "best_position": 1,
+      "collab_share_pct": 0.0
+    },
+    {
+      "rank": 7,
+      "artist": "Central Cee",
+      "appearances": 532,
+      "slot_share_pct": 1.92,
+      "unique_songs": 12,
+      "days_on_chart": 373,
+      "avg_position": 16.6,
+      "best_position": 1,
+      "collab_share_pct": 98.1
+    },
+    {
+      "rank": 8,
+      "artist": "Drake",
+      "appearances": 516,
+      "slot_share_pct": 1.86,
+      "unique_songs": 37,
+      "days_on_chart": 238,
+      "avg_position": 28.1,
+      "best_position": 1,
+      "collab_share_pct": 12.4
+    },
+    {
+      "rank": 9,
+      "artist": "The Killers",
+      "appearances": 511,
+      "slot_share_pct": 1.84,
+      "unique_songs": 1,
+      "days_on_chart": 511,
+      "avg_position": 30.1,
+      "best_position": 8,
+      "collab_share_pct": 0.0
+    },
+    {
+      "rank": 10,
+      "artist": "Dua Lipa",
+      "appearances": 484,
+      "slot_share_pct": 1.74,
+      "unique_songs": 6,
+      "days_on_chart": 328,
+      "avg_position": 21.4,
+      "best_position": 2,
+      "collab_share_pct": 0.0
+    }
+  ],
+  "monthly_cr5": [
+    {
+      "month": "2024-05",
+      "cr5": 0.1866,
+      "aci": 197.5468,
+      "unique_artists": 69
+    },
+    {
+      "month": "2024-06",
+      "cr5": 0.24,
+      "aci": 227.0322,
+      "unique_artists": 84
+    },
+    {
+      "month": "2024-07",
+      "cr5": 0.2333,
+      "aci": 241.7279,
+      "unique_artists": 84
+    },
+    {
+      "month": "2024-08",
+      "cr5": 0.1833,
+      "aci": 185.3978,
+      "unique_artists": 82
+    },
+    {
+      "month": "2024-09",
+      "cr5": 0.2313,
+      "aci": 255.2077,
+      "unique_artists": 86
+    },
+    {
+      "month": "2024-10",
+      "cr5": 0.2884,
+      "aci": 298.2545,
+      "unique_artists": 80
+    },
+    {
+      "month": "2024-11",
+      "cr5": 0.2508,
+      "aci": 260.4765,
+      "unique_artists": 104
+    },
+    {
+      "month": "2024-12",
+      "cr5": 0.1459,
+      "aci": 152.9837,
+      "unique_artists": 110
+    },
+    {
+      "month": "2025-01",
+      "cr5": 0.1717,
+      "aci": 180.1544,
+      "unique_artists": 98
+    },
+    {
+      "month": "2025-02",
+      "cr5": 0.2123,
+      "aci": 218.9409,
+      "unique_artists": 76
+    },
+    {
+      "month": "2025-03",
+      "cr5": 0.1953,
+      "aci": 225.9365,
+      "unique_artists": 70
+    },
+    {
+      "month": "2025-04",
+      "cr5": 0.3007,
+      "aci": 411.2305,
+      "unique_artists": 66
+    },
+    {
+      "month": "2025-05",
+      "cr5": 0.3453,
+      "aci": 479.8606,
+      "unique_artists": 70
+    },
+    {
+      "month": "2025-06",
+      "cr5": 0.2944,
+      "aci": 322.0846,
+      "unique_artists": 72
+    },
+    {
+      "month": "2025-07",
+      "cr5": 0.2497,
+      "aci": 255.3469,
+      "unique_artists": 74
+    },
+    {
+      "month": "2025-08",
+      "cr5": 0.2894,
+      "aci": 279.872,
+      "unique_artists": 69
+    },
+    {
+      "month": "2025-09",
+      "cr5": 0.316,
+      "aci": 350.6307,
+      "unique_artists": 62
+    },
+    {
+      "month": "2025-10",
+      "cr5": 0.2554,
+      "aci": 276.0698,
+      "unique_artists": 63
+    },
+    {
+      "month": "2025-11",
+      "cr5": 0.2626,
+      "aci": 273.6121,
+      "unique_artists": 87
+    }
+  ]
+}

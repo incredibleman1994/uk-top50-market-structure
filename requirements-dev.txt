@@ -1,0 +1,6 @@
+# Extra packages for the notebook and for regenerating figures (run_analysis.py)
+-r requirements.txt
+matplotlib>=3.7
+jupyter
+nbformat
+ipykernel
