@@ -11,7 +11,7 @@ Instead of asking *which songs are popular*, this project asks *how the UK Top 5
 | GitHub repository | (https://github.com/incredibleman1994/uk-top50-market-structure |
 | Research paper | [`reports/Research_Paper_UK_Top50.docx`](reports/Research_Paper_UK_Top50.docx) ([PDF](reports/Research_Paper_UK_Top50.pdf)) |
 | Executive summary | [`reports/Executive_Summary_UK_Top50.docx`](reports/Executive_Summary_UK_Top50.docx) ([PDF](reports/Executive_Summary_UK_Top50.pdf)) |
-| Deployed Streamlit app | _add your Streamlit Cloud link here_ |
+|  |  |
 | Project explanation video | _add your video link here_ |
 | Internship experience and feedback video | _add your video link here_ |
 
